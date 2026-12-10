@@ -5,8 +5,8 @@
 <h1 align="center">Kelmi</h1>
 
 <p align="center">
-  <b><u>Ke</u>skisyvien <u>l</u>ämpökaivojen <u>mi</u>toitustyökalu</b><br>
-  <b>A design tool for medium-deep borehole heat exchangers</b><br>
+  <b><ins>Ke</ins>skisyvien <ins>l</ins>ämpökaivojen <ins>mi</ins>toitustyökalu</b><br>
+  <b>A design tool for medium-deep borehole heat exchangers</b><br><br>
   Geological Survey of Finland (GTK)
 </p>
 
